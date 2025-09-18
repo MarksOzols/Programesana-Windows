@@ -1,0 +1,75 @@
+﻿<Window x:Class="_1_Patstavigais_MO.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:_1_Patstavigais_MO"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="500" Width="650">
+    <Grid Margin="25">
+        <Grid.RowDefinitions>
+            <RowDefinition Height=" 35"/>
+            <RowDefinition Height="15"/>
+            <RowDefinition Height="35"/>
+            <RowDefinition Height="15"/>
+            <RowDefinition Height="35"/>
+            <RowDefinition Height="15"/>
+            <RowDefinition Height="35"/>
+            <RowDefinition Height="15"/>
+
+        </Grid.RowDefinitions>
+        <TextBlock
+        Grid.Row="0" 
+        Name="NameTB" 
+        Text="Enter Number" 
+        FontSize="25" 
+        HorizontalAlignment="Right"
+        VerticalAlignment="Center"
+        ></TextBlock>
+
+        <TextBox
+        Grid.Row="2" 
+        Name="Box1" 
+        Width="260"
+        FontSize="25" 
+        HorizontalAlignment="Right"
+        VerticalAlignment="Center"
+         ></TextBox>
+
+        <TextBlock
+        Grid.Row="4" 
+        Name="Name2TB" 
+            Text="Sum of digits:"
+        FontSize="25" 
+        HorizontalAlignment="Right"
+        VerticalAlignment="Center"
+></TextBlock>
+
+        <Button
+        Grid.Row="6" 
+        Grid.Column="2"
+        Name="BTN1"
+        Width="135"
+        FontSize="25"
+        Content="SUM"
+        HorizontalAlignment="Left"
+        VerticalAlignment="Center"   
+        Click="Sum_Click"
+        ></Button>
+
+        <TextBlock
+        Grid.Row="4"
+        Grid.Column="2"
+        Name="Export" 
+        FontSize="25" 
+        HorizontalAlignment="Left"
+        VerticalAlignment="Center"
+></TextBlock>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="0.4*"/>
+            <ColumnDefinition Width="0.1*"/>
+            <ColumnDefinition Width="0.4*"/>
+
+        </Grid.ColumnDefinitions>
+    </Grid>
+</Window>
